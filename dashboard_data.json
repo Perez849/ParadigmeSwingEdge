@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:41:50.295654",
+  "generated_at": "2027-01-01T15:32:54.030480",
   "alerts": [
     {
       "ticker": "IS0E.DE",
@@ -294,8 +294,8 @@
       "urgency": "HACE 5d",
       "days_ago": 5,
       "price": 80.07,
-      "current_price": 80.0,
-      "current_pnl": 0.45,
+      "current_price": 80.09,
+      "current_pnl": 0.57,
       "stop_loss": 74.98,
       "take_profit": 86.48,
       "stop_pct": 6.36,
@@ -309,9 +309,9 @@
       "max_days": 12,
       "trail_act": 5.0,
       "trail_atr": 1.2,
-      "trail_sl": 77.56,
+      "trail_sl": 77.65,
       "ema50_ok": true,
-      "ema50_val": 78.79
+      "ema50_val": 78.8
     },
     {
       "ticker": "WTIF.DE",
@@ -5548,7 +5548,7 @@
         "options_ticker": "GDX",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 1,
         "trade_expiring_soon": true,
         "proxy_price": 75.06,
@@ -5557,9 +5557,9 @@
         "max_pain": 37.48,
         "max_pain_pct": 6.6,
         "max_pain_valid": true,
-        "implied_move_pct": 1.7,
-        "implied_up": 35.77,
-        "implied_down": 34.57,
+        "implied_move_pct": 1.8,
+        "implied_up": 35.8,
+        "implied_down": 34.54,
         "tp_in_range": false,
         "skew": -18.0,
         "skew_detail": {
@@ -5568,8 +5568,8 @@
           "put_price": 1.31,
           "call_price": 1.55
         },
-        "iv_rank": 10.0,
-        "atm_iv": 41.8,
+        "iv_rank": 13.0,
+        "atm_iv": 42.8,
         "hv_252": 52.5,
         "hv_21": 36.1,
         "oi_map": [
@@ -5726,7 +5726,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+4.0%) está FUERA del implied move ±1.7% para los 1d restantes (IV anualizada: 41.8%). El mercado solo descuenta ±1.7% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+4.0%) está FUERA del implied move ±1.8% para los 1d restantes (IV anualizada: 42.8%). El mercado solo descuenta ±1.8% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "bullish",
@@ -5734,7 +5734,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 10% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 13% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -10362,7 +10362,7 @@
         "options_ticker": "REMX",
         "is_proxy": true,
         "expiration": "2027-01-15",
-        "days_to_exp": 14,
+        "days_to_exp": 13,
         "days_remaining": 12,
         "trade_expiring_soon": false,
         "proxy_price": 48.38,
@@ -10371,9 +10371,9 @@
         "max_pain": 9.37,
         "max_pain_pct": 3.3,
         "max_pain_valid": true,
-        "implied_move_pct": 7.2,
-        "implied_up": 9.72,
-        "implied_down": 8.42,
+        "implied_move_pct": 7.5,
+        "implied_up": 9.75,
+        "implied_down": 8.39,
         "tp_in_range": false,
         "skew": 69.7,
         "skew_detail": {
@@ -10382,8 +10382,8 @@
           "put_price": 1.31,
           "call_price": 0.85
         },
-        "iv_rank": 64.0,
-        "atm_iv": 49.9,
+        "iv_rank": 69.0,
+        "atm_iv": 51.8,
         "hv_252": 47.4,
         "hv_21": 33.4,
         "oi_map": [
@@ -10539,7 +10539,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+12.0%) está FUERA del implied move ±7.2% para los 12d restantes (IV anualizada: 49.9%). El mercado solo descuenta ±7.2% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+12.0%) está FUERA del implied move ±7.5% para los 12d restantes (IV anualizada: 51.8%). El mercado solo descuenta ±7.5% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "bullish",
@@ -10547,7 +10547,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 64% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 69% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -15460,7 +15460,7 @@
         "options_ticker": "SMH",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 9,
         "trade_expiring_soon": false,
         "proxy_price": 431.04,
@@ -15469,9 +15469,9 @@
         "max_pain": 15.35,
         "max_pain_pct": 1.5,
         "max_pain_valid": true,
-        "implied_move_pct": 5.5,
-        "implied_up": 15.95,
-        "implied_down": 14.29,
+        "implied_move_pct": 5.6,
+        "implied_up": 15.97,
+        "implied_down": 14.27,
         "tp_in_range": false,
         "skew": 8.8,
         "skew_detail": {
@@ -15480,8 +15480,8 @@
           "put_price": 9.57,
           "call_price": 8.98
         },
-        "iv_rank": 24.0,
-        "atm_iv": 43.9,
+        "iv_rank": 25.0,
+        "atm_iv": 45.0,
         "hv_252": 49.5,
         "hv_21": 56.8,
         "oi_map": [
@@ -15620,7 +15620,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+8.0%) está FUERA del implied move ±5.5% para los 9d restantes (IV anualizada: 43.9%). El mercado solo descuenta ±5.5% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+8.0%) está FUERA del implied move ±5.6% para los 9d restantes (IV anualizada: 45.0%). El mercado solo descuenta ±5.6% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -15628,7 +15628,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 24% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 25% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           }
         ],
         "verdict": "CONFIRMA",
@@ -18144,7 +18144,7 @@
         "options_ticker": "QQQ",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 5,
         "trade_expiring_soon": false,
         "proxy_price": 662.52,
@@ -18164,8 +18164,8 @@
           "put_price": 4.12,
           "call_price": 1.61
         },
-        "iv_rank": 25.0,
-        "atm_iv": 20.9,
+        "iv_rank": 27.0,
+        "atm_iv": 21.4,
         "hv_252": 24.5,
         "hv_21": 27.0,
         "oi_map": [
@@ -18322,7 +18322,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.0% para los 5d restantes (IV anualizada: 20.9%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.0% para los 5d restantes (IV anualizada: 21.4%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -18330,7 +18330,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 25% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 27% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -20939,7 +20939,7 @@
         "options_ticker": "QQQ",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 5,
         "trade_expiring_soon": false,
         "proxy_price": 662.52,
@@ -20959,8 +20959,8 @@
           "put_price": 4.12,
           "call_price": 1.61
         },
-        "iv_rank": 25.0,
-        "atm_iv": 20.9,
+        "iv_rank": 27.0,
+        "atm_iv": 21.4,
         "hv_252": 24.5,
         "hv_21": 27.0,
         "oi_map": [
@@ -21117,7 +21117,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.0% para los 5d restantes (IV anualizada: 20.9%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.0% para los 5d restantes (IV anualizada: 21.4%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -21125,7 +21125,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 25% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 27% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -23683,7 +23683,7 @@
         "options_ticker": "SPY",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 10,
         "trade_expiring_soon": false,
         "proxy_price": 723.41,
@@ -23692,14 +23692,14 @@
         "max_pain": 152.01,
         "max_pain_pct": 0.5,
         "max_pain_valid": true,
-        "implied_move_pct": 1.9,
-        "implied_up": 154.13,
-        "implied_down": 148.39,
+        "implied_move_pct": 2.0,
+        "implied_up": 154.29,
+        "implied_down": 148.23,
         "tp_in_range": false,
         "skew": null,
         "skew_detail": {},
-        "iv_rank": 28.0,
-        "atm_iv": 14.6,
+        "iv_rank": 30.0,
+        "atm_iv": 15.0,
         "hv_252": 15.9,
         "hv_21": 20.2,
         "oi_map": [
@@ -23851,24 +23851,24 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+10.0%) está FUERA del implied move ±1.9% para los 10d restantes (IV anualizada: 14.6%). El mercado solo descuenta ±1.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+10.0%) está FUERA del implied move ±2.0% para los 10d restantes (IV anualizada: 15.0%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
             "msg": "Max Pain en 152.01 (+0.5% vs precio actual) — muy cerca del precio actual. Sin presión direccional significativa desde este ángulo."
           },
           {
-            "type": "bullish",
-            "msg": "IV Rank 28% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "type": "neutral",
+            "msg": "IV Rank 30% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
             "msg": "Muros de calls (resistencia gamma): 156.82 (OI 59.4K), 157.87 (OI 59.2K). Concentración alta de calls vendidas — los market makers deben vender el subyacente si el precio sube hacia esos strikes (fuerza natural de resistencia)."
           }
         ],
-        "verdict": "CONFIRMA",
-        "verdict_color": "green",
-        "verdict_msg": "Opciones confirman sesgo alcista (2 señales positivas vs 0 negativas). Convicción alta.",
+        "verdict": "CONFIRMA CON CAUTELA",
+        "verdict_color": "yellow",
+        "verdict_msg": "Dirección confirmada pero con advertencias — principalmente que tu TP puede ser ambicioso para el vencimiento actual.",
         "data_quality": "media",
         "total_call_oi": 234411,
         "total_put_oi": 109824
@@ -25937,7 +25937,7 @@
         "options_ticker": "SPY",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 6,
         "trade_expiring_soon": false,
         "proxy_price": 723.41,
@@ -25952,8 +25952,8 @@
         "tp_in_range": false,
         "skew": null,
         "skew_detail": {},
-        "iv_rank": 28.0,
-        "atm_iv": 14.6,
+        "iv_rank": 30.0,
+        "atm_iv": 15.0,
         "hv_252": 15.9,
         "hv_21": 20.2,
         "oi_map": [
@@ -26105,24 +26105,24 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+12.0%) está FUERA del implied move ±1.5% para los 6d restantes (IV anualizada: 14.6%). El mercado solo descuenta ±1.5% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+12.0%) está FUERA del implied move ±1.5% para los 6d restantes (IV anualizada: 15.0%). El mercado solo descuenta ±1.5% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
             "msg": "Max Pain en 321.77 (+0.5% vs precio actual) — muy cerca del precio actual. Sin presión direccional significativa desde este ángulo."
           },
           {
-            "type": "bullish",
-            "msg": "IV Rank 28% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "type": "neutral",
+            "msg": "IV Rank 30% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
             "msg": "Muros de calls (resistencia gamma): 331.95 (OI 59.4K), 334.16 (OI 59.2K). Concentración alta de calls vendidas — los market makers deben vender el subyacente si el precio sube hacia esos strikes (fuerza natural de resistencia)."
           }
         ],
-        "verdict": "CONFIRMA",
-        "verdict_color": "green",
-        "verdict_msg": "Opciones confirman sesgo alcista (2 señales positivas vs 0 negativas). Convicción alta.",
+        "verdict": "CONFIRMA CON CAUTELA",
+        "verdict_color": "yellow",
+        "verdict_msg": "Dirección confirmada pero con advertencias — principalmente que tu TP puede ser ambicioso para el vencimiento actual.",
         "data_quality": "media",
         "total_call_oi": 234411,
         "total_put_oi": 109824
@@ -28480,7 +28480,7 @@
         "options_ticker": "XLE",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 10,
         "trade_expiring_soon": false,
         "proxy_price": 62.74,
@@ -28489,9 +28489,9 @@
         "max_pain": 45.88,
         "max_pain_pct": -0.4,
         "max_pain_valid": true,
-        "implied_move_pct": 3.2,
-        "implied_up": 47.53,
-        "implied_down": 44.59,
+        "implied_move_pct": 3.3,
+        "implied_up": 47.58,
+        "implied_down": 44.54,
         "tp_in_range": false,
         "skew": -22.6,
         "skew_detail": {
@@ -28500,8 +28500,8 @@
           "put_price": 0.35,
           "call_price": 0.46
         },
-        "iv_rank": 57.0,
-        "atm_iv": 24.6,
+        "iv_rank": 62.0,
+        "atm_iv": 25.2,
         "hv_252": 24.0,
         "hv_21": 26.3,
         "oi_map": [
@@ -28649,7 +28649,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+10.0%) está FUERA del implied move ±3.2% para los 10d restantes (IV anualizada: 24.6%). El mercado solo descuenta ±3.2% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+10.0%) está FUERA del implied move ±3.3% para los 10d restantes (IV anualizada: 25.2%). El mercado solo descuenta ±3.3% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -28657,7 +28657,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 57% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 62% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -31194,7 +31194,7 @@
         "options_ticker": "XLI",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 6,
         "trade_expiring_soon": false,
         "proxy_price": 165.39,
@@ -31214,8 +31214,8 @@
           "put_price": 0.77,
           "call_price": 0.34
         },
-        "iv_rank": 35.0,
-        "atm_iv": 18.3,
+        "iv_rank": 37.0,
+        "atm_iv": 18.7,
         "hv_252": 19.7,
         "hv_21": 21.9,
         "oi_map": [
@@ -31363,7 +31363,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+6.0%) está FUERA del implied move ±1.9% para los 6d restantes (IV anualizada: 18.3%). El mercado solo descuenta ±1.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+6.0%) está FUERA del implied move ±1.9% para los 6d restantes (IV anualizada: 18.7%). El mercado solo descuenta ±1.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -31371,7 +31371,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 35% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 37% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -34163,7 +34163,7 @@
         "options_ticker": "EUFN",
         "is_proxy": true,
         "expiration": "2027-01-15",
-        "days_to_exp": 14,
+        "days_to_exp": 13,
         "days_remaining": 5,
         "trade_expiring_soon": false,
         "proxy_price": 36.22,
@@ -34172,14 +34172,14 @@
         "max_pain": 40.56,
         "max_pain_pct": 7.7,
         "max_pain_valid": true,
-        "implied_move_pct": 2.9,
-        "implied_up": 38.76,
-        "implied_down": 36.58,
+        "implied_move_pct": 3.0,
+        "implied_up": 38.8,
+        "implied_down": 36.54,
         "tp_in_range": false,
         "skew": null,
         "skew_detail": {},
-        "iv_rank": 97.0,
-        "atm_iv": 30.7,
+        "iv_rank": 100.0,
+        "atm_iv": 31.9,
         "hv_252": 22.5,
         "hv_21": 20.1,
         "oi_map": [
@@ -34323,7 +34323,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+10.0%) está FUERA del implied move ±2.9% para los 5d restantes (IV anualizada: 30.7%). El mercado solo descuenta ±2.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+10.0%) está FUERA del implied move ±3.0% para los 5d restantes (IV anualizada: 31.9%). El mercado solo descuenta ±3.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "bullish",
@@ -34331,7 +34331,7 @@
           },
           {
             "type": "warning",
-            "msg": "IV Rank 97% — la volatilidad implícita está en el percentil 97 de su rango anual. Las opciones están CARAS. Comprar opciones aquí es caro — si vas a operar opciones, mejor vender premium que comprarlo."
+            "msg": "IV Rank 100% — la volatilidad implícita está en el percentil 100 de su rango anual. Las opciones están CARAS. Comprar opciones aquí es caro — si vas a operar opciones, mejor vender premium que comprarlo."
           },
           {
             "type": "neutral",
@@ -36919,7 +36919,7 @@
         "options_ticker": "EEM",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 7,
         "trade_expiring_soon": false,
         "proxy_price": 56.42,
@@ -36928,9 +36928,9 @@
         "max_pain": 39.35,
         "max_pain_pct": 2.8,
         "max_pain_valid": true,
-        "implied_move_pct": 2.7,
-        "implied_up": 39.31,
-        "implied_down": 37.25,
+        "implied_move_pct": 2.8,
+        "implied_up": 39.35,
+        "implied_down": 37.21,
         "tp_in_range": false,
         "skew": 37.5,
         "skew_detail": {
@@ -36939,8 +36939,8 @@
           "put_price": 0.49,
           "call_price": 0.38
         },
-        "iv_rank": 26.0,
-        "atm_iv": 24.6,
+        "iv_rank": 28.0,
+        "atm_iv": 25.2,
         "hv_252": 29.2,
         "hv_21": 23.7,
         "oi_map": [
@@ -37096,7 +37096,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+12.0%) está FUERA del implied move ±2.7% para los 7d restantes (IV anualizada: 24.6%). El mercado solo descuenta ±2.7% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+12.0%) está FUERA del implied move ±2.8% para los 7d restantes (IV anualizada: 25.2%). El mercado solo descuenta ±2.8% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -37104,7 +37104,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 26% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 28% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -39411,14 +39411,14 @@
           "open": 79.89,
           "high": 80.05,
           "low": 79.25,
-          "close": 80.0,
+          "close": 80.09,
           "volume": 5898,
-          "ema_f": 79.04,
-          "ema_s": 78.69,
-          "ema_t": 78.79,
-          "rsi": 60.9,
+          "ema_f": 79.05,
+          "ema_s": 78.7,
+          "ema_t": 78.8,
+          "rsi": 61.9,
           "adx": 19.9,
-          "macd_h": 0.557,
+          "macd_h": 0.565,
           "vol_r": 0.38,
           "signal": 0,
           "score": 64
@@ -39431,8 +39431,8 @@
         "urgency": "HACE 5d",
         "days_ago": 5,
         "price": 80.07,
-        "current_price": 80.0,
-        "current_pnl": 0.45,
+        "current_price": 80.09,
+        "current_pnl": 0.57,
         "stop_loss": 74.98,
         "take_profit": 86.48,
         "stop_pct": 6.36,
@@ -39446,15 +39446,15 @@
         "max_days": 12,
         "trail_act": 5.0,
         "trail_atr": 1.2,
-        "trail_sl": 77.56,
+        "trail_sl": 77.65,
         "ema50_ok": true,
-        "ema50_val": 78.79
+        "ema50_val": 78.8
       },
       "options": {
         "options_ticker": "EWP",
         "is_proxy": true,
         "expiration": "2027-01-15",
-        "days_to_exp": 14,
+        "days_to_exp": 13,
         "days_remaining": 7,
         "trade_expiring_soon": false,
         "proxy_price": 54.63,
@@ -39463,9 +39463,9 @@
         "max_pain": 83.54,
         "max_pain_pct": 4.3,
         "max_pain_valid": true,
-        "implied_move_pct": 6.7,
-        "implied_up": 85.43,
-        "implied_down": 74.71,
+        "implied_move_pct": 7.0,
+        "implied_up": 85.67,
+        "implied_down": 74.47,
         "tp_in_range": false,
         "skew": -0.9,
         "skew_detail": {
@@ -39475,7 +39475,7 @@
           "call_price": 0.5
         },
         "iv_rank": 100.0,
-        "atm_iv": 60.8,
+        "atm_iv": 63.1,
         "hv_252": 20.8,
         "hv_21": 17.4,
         "oi_map": [
@@ -39501,14 +39501,6 @@
             "call_oi": 0,
             "put_oi": 8,
             "total_oi": 8,
-            "dominant": "PUT"
-          },
-          {
-            "strike_proxy": 52.0,
-            "strike_asset": 76.22,
-            "call_oi": 0,
-            "put_oi": 1,
-            "total_oi": 1,
             "dominant": "PUT"
           },
           {
@@ -39584,6 +39576,14 @@
             "dominant": "CALL"
           },
           {
+            "strike_proxy": 64.0,
+            "strike_asset": 93.8,
+            "call_oi": 2,
+            "put_oi": 0,
+            "total_oi": 2,
+            "dominant": "CALL"
+          },
+          {
             "strike_proxy": 65.0,
             "strike_asset": 95.27,
             "call_oi": 0,
@@ -39623,7 +39623,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+8.0%) está FUERA del implied move ±6.7% para los 7d restantes (IV anualizada: 60.8%). El mercado solo descuenta ±6.7% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+8.0%) está FUERA del implied move ±7.0% para los 7d restantes (IV anualizada: 63.1%). El mercado solo descuenta ±7.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "bullish",
@@ -39642,13 +39642,13 @@
         "verdict_color": "yellow",
         "verdict_msg": "Dirección confirmada pero con advertencias — principalmente que tu TP puede ser ambicioso para el vencimiento actual.",
         "data_quality": "alta",
-        "total_call_oi": 258,
+        "total_call_oi": 260,
         "total_put_oi": 60
       },
       "optimized_at": "2026-03-05",
       "trades_updated_at": "2026-12-16T17:45:14.675303",
       "asset_ema50_ok": true,
-      "asset_ema50_val": 78.79
+      "asset_ema50_val": 78.8
     },
     "WTIF.DE": {
       "ticker": "WTIF.DE",
@@ -42219,7 +42219,7 @@
         "options_ticker": "EWJ",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 8,
         "trade_expiring_soon": false,
         "proxy_price": 89.45,
@@ -42228,9 +42228,9 @@
         "max_pain": 55.98,
         "max_pain_pct": 1.7,
         "max_pain_valid": true,
-        "implied_move_pct": 2.8,
-        "implied_up": 56.57,
-        "implied_down": 53.49,
+        "implied_move_pct": 2.9,
+        "implied_up": 56.63,
+        "implied_down": 53.43,
         "tp_in_range": false,
         "skew": -51.3,
         "skew_detail": {
@@ -42239,8 +42239,8 @@
           "put_price": 0.5,
           "call_price": 1.05
         },
-        "iv_rank": 53.0,
-        "atm_iv": 24.0,
+        "iv_rank": 56.0,
+        "atm_iv": 24.6,
         "hv_252": 23.3,
         "hv_21": 19.9,
         "oi_map": [
@@ -42405,7 +42405,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.8% para los 8d restantes (IV anualizada: 24.0%). El mercado solo descuenta ±2.8% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+8.0%) está FUERA del implied move ±2.9% para los 8d restantes (IV anualizada: 24.6%). El mercado solo descuenta ±2.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -42413,7 +42413,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 53% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 56% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -47711,16 +47711,16 @@
           "date": "2026-12-31",
           "open": 136.43,
           "high": 136.99,
-          "low": 134.28,
+          "low": 134.27,
           "close": 134.44,
-          "volume": 890097,
+          "volume": 918800,
           "ema_f": 133.98,
           "ema_s": 133.16,
           "ema_t": 129.14,
           "rsi": 52.3,
           "adx": 11.3,
           "macd_h": -0.296,
-          "vol_r": 0.69,
+          "vol_r": 0.71,
           "signal": 0,
           "score": 38
         }
@@ -47755,7 +47755,7 @@
         "options_ticker": "WPM",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 1,
         "trade_expiring_soon": true,
         "proxy_price": 134.44,
@@ -47764,9 +47764,9 @@
         "max_pain": 133.0,
         "max_pain_pct": -1.1,
         "max_pain_valid": true,
-        "implied_move_pct": 1.8,
-        "implied_up": 137.05,
-        "implied_down": 132.21,
+        "implied_move_pct": 1.9,
+        "implied_up": 137.19,
+        "implied_down": 132.07,
         "tp_in_range": false,
         "skew": -17.4,
         "skew_detail": {
@@ -47775,8 +47775,8 @@
           "put_price": 2.9,
           "call_price": 3.58
         },
-        "iv_rank": 15.0,
-        "atm_iv": 43.9,
+        "iv_rank": 18.0,
+        "atm_iv": 45.0,
         "hv_252": 53.7,
         "hv_21": 37.9,
         "oi_map": [
@@ -47932,7 +47932,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+6.0%) está FUERA del implied move ±1.8% para los 1d restantes (IV anualizada: 43.9%). El mercado solo descuenta ±1.8% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+6.0%) está FUERA del implied move ±1.9% para los 1d restantes (IV anualizada: 45.0%). El mercado solo descuenta ±1.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -47940,7 +47940,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 15% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 18% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -50350,7 +50350,7 @@
           "high": 66.73,
           "low": 65.4,
           "close": 65.91,
-          "volume": 1785561,
+          "volume": 1795500,
           "ema_f": 66.3,
           "ema_s": 66.66,
           "ema_t": 77.71,
@@ -50392,7 +50392,7 @@
         "options_ticker": "CCJ",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 3,
         "trade_expiring_soon": false,
         "proxy_price": 65.91,
@@ -50412,8 +50412,8 @@
           "put_price": 1.58,
           "call_price": 1.73
         },
-        "iv_rank": 35.0,
-        "atm_iv": 46.5,
+        "iv_rank": 39.0,
+        "atm_iv": 47.7,
         "hv_252": 50.7,
         "hv_21": 31.9,
         "oi_map": [
@@ -50552,7 +50552,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+4.0%) está FUERA del implied move ±3.4% para los 3d restantes (IV anualizada: 46.5%). El mercado solo descuenta ±3.4% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+4.0%) está FUERA del implied move ±3.4% para los 3d restantes (IV anualizada: 47.7%). El mercado solo descuenta ±3.4% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -50560,7 +50560,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 35% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 39% — volatilidad en rango normal. Ni cara ni barata."
           }
         ],
         "verdict": "CONFIRMA CON CAUTELA",
@@ -53187,14 +53187,14 @@
           "high": 142.56,
           "low": 138.2,
           "close": 138.68,
-          "volume": 3133456,
+          "volume": 3191000,
           "ema_f": 140.45,
           "ema_s": 137.4,
           "ema_t": 139.94,
           "rsi": 51.2,
           "adx": 30.6,
           "macd_h": 0.588,
-          "vol_r": 0.72,
+          "vol_r": 0.74,
           "signal": 0,
           "score": 55
         }
@@ -53229,7 +53229,7 @@
         "options_ticker": "VST",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 3,
         "trade_expiring_soon": false,
         "proxy_price": 138.68,
@@ -53238,9 +53238,9 @@
         "max_pain": 140.0,
         "max_pain_pct": 1.0,
         "max_pain_valid": true,
-        "implied_move_pct": 3.2,
-        "implied_up": 153.56,
-        "implied_down": 144.04,
+        "implied_move_pct": 3.3,
+        "implied_up": 153.71,
+        "implied_down": 143.89,
         "tp_in_range": false,
         "skew": 17.1,
         "skew_detail": {
@@ -53249,8 +53249,8 @@
           "put_price": 3.13,
           "call_price": 2.93
         },
-        "iv_rank": 22.0,
-        "atm_iv": 43.9,
+        "iv_rank": 24.0,
+        "atm_iv": 45.0,
         "hv_252": 54.0,
         "hv_21": 45.9,
         "oi_map": [
@@ -53398,7 +53398,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+4.0%) está FUERA del implied move ±3.2% para los 3d restantes (IV anualizada: 43.9%). El mercado solo descuenta ±3.2% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+4.0%) está FUERA del implied move ±3.3% para los 3d restantes (IV anualizada: 45.0%). El mercado solo descuenta ±3.3% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -53406,7 +53406,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 22% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 24% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -56020,7 +56020,7 @@
           "high": 432.0,
           "low": 415.05,
           "close": 423.08,
-          "volume": 780103,
+          "volume": 780800,
           "ema_f": 416.74,
           "ema_s": 401.03,
           "ema_t": 456.87,
@@ -56062,7 +56062,7 @@
         "options_ticker": "AXON",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 4,
         "trade_expiring_soon": false,
         "proxy_price": 423.08,
@@ -56071,9 +56071,9 @@
         "max_pain": 415.0,
         "max_pain_pct": -1.9,
         "max_pain_valid": true,
-        "implied_move_pct": 4.6,
-        "implied_up": 451.86,
-        "implied_down": 412.12,
+        "implied_move_pct": 4.7,
+        "implied_up": 452.29,
+        "implied_down": 411.69,
         "tp_in_range": false,
         "skew": -21.2,
         "skew_detail": {
@@ -56082,8 +56082,8 @@
           "put_price": 12.82,
           "call_price": 15.46
         },
-        "iv_rank": 33.0,
-        "atm_iv": 54.9,
+        "iv_rank": 35.0,
+        "atm_iv": 56.2,
         "hv_252": 66.9,
         "hv_21": 48.7,
         "oi_map": [
@@ -56222,7 +56222,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+6.0%) está FUERA del implied move ±4.6% para los 4d restantes (IV anualizada: 54.9%). El mercado solo descuenta ±4.6% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+6.0%) está FUERA del implied move ±4.7% para los 4d restantes (IV anualizada: 56.2%). El mercado solo descuenta ±4.7% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -56230,7 +56230,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 33% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 35% — volatilidad en rango normal. Ni cara ni barata."
           }
         ],
         "verdict": "CONFIRMA CON CAUTELA",
@@ -58464,14 +58464,14 @@
           "date": "2026-12-31",
           "open": 25.79,
           "high": 26.17,
-          "low": 25.3,
+          "low": 25.29,
           "close": 25.65,
-          "volume": 16818793,
+          "volume": 16877600,
           "ema_f": 26.0,
           "ema_s": 25.49,
           "ema_t": 29.75,
           "rsi": 50.0,
-          "adx": 24.1,
+          "adx": 24.0,
           "macd_h": 0.45,
           "vol_r": 0.6,
           "signal": 0,
@@ -58508,7 +58508,7 @@
         "options_ticker": "SMCI",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 11,
         "trade_expiring_soon": false,
         "proxy_price": 25.65,
@@ -58517,9 +58517,9 @@
         "max_pain": 25.0,
         "max_pain_pct": -2.5,
         "max_pain_valid": true,
-        "implied_move_pct": 10.1,
-        "implied_up": 30.48,
-        "implied_down": 24.88,
+        "implied_move_pct": 10.4,
+        "implied_up": 30.56,
+        "implied_down": 24.8,
         "tp_in_range": true,
         "skew": -44.2,
         "skew_detail": {
@@ -58528,8 +58528,8 @@
           "put_price": 0.92,
           "call_price": 1.35
         },
-        "iv_rank": 14.0,
-        "atm_iv": 73.2,
+        "iv_rank": 16.0,
+        "atm_iv": 75.0,
         "hv_252": 96.9,
         "hv_21": 73.8,
         "oi_map": [
@@ -58661,7 +58661,7 @@
           },
           {
             "type": "bullish",
-            "msg": "Tu TP (+6.0%) está dentro del implied move ±10.1% calculado para los 11d restantes del trade (IV anualizada: 73.2%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-12.1%) también está dentro del rango — el trade tiene sentido temporalmente."
+            "msg": "Tu TP (+6.0%) está dentro del implied move ±10.4% calculado para los 11d restantes del trade (IV anualizada: 75.0%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-12.1%) también está dentro del rango — el trade tiene sentido temporalmente."
           },
           {
             "type": "neutral",
@@ -58669,7 +58669,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 14% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 16% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -60855,10 +60855,10 @@
         {
           "date": "2026-12-31",
           "open": 32.47,
-          "high": 32.63,
+          "high": 32.65,
           "low": 31.55,
           "close": 31.92,
-          "volume": 3974555,
+          "volume": 3991700,
           "ema_f": 33.53,
           "ema_s": 33.54,
           "ema_t": 33.26,
@@ -63319,14 +63319,14 @@
           "high": 302.27,
           "low": 294.0,
           "close": 297.06,
-          "volume": 1178010,
+          "volume": 1187400,
           "ema_f": 309.53,
           "ema_s": 311.41,
           "ema_t": 300.29,
           "rsi": 33.3,
           "adx": 18.9,
           "macd_h": -1.568,
-          "vol_r": 0.62,
+          "vol_r": 0.63,
           "signal": 0,
           "score": 0
         }
@@ -65848,7 +65848,7 @@
           "high": 12.44,
           "low": 12.27,
           "close": 12.39,
-          "volume": 30611290,
+          "volume": 30861500,
           "ema_f": 12.29,
           "ema_s": 12.09,
           "ema_t": 12.38,
@@ -65890,7 +65890,7 @@
         "options_ticker": "F",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 2,
         "trade_expiring_soon": true,
         "proxy_price": 12.39,
@@ -65899,9 +65899,9 @@
         "max_pain": 12.0,
         "max_pain_pct": -3.1,
         "max_pain_valid": true,
-        "implied_move_pct": 1.9,
-        "implied_up": 12.76,
-        "implied_down": 12.28,
+        "implied_move_pct": 2.0,
+        "implied_up": 12.77,
+        "implied_down": 12.27,
         "tp_in_range": false,
         "skew": 99.1,
         "skew_detail": {
@@ -65910,8 +65910,8 @@
           "put_price": 0.21,
           "call_price": 0.17
         },
-        "iv_rank": 20.0,
-        "atm_iv": 32.9,
+        "iv_rank": 21.0,
+        "atm_iv": 33.7,
         "hv_252": 38.1,
         "hv_21": 43.2,
         "oi_map": [
@@ -66043,7 +66043,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+4.0%) está FUERA del implied move ±1.9% para los 2d restantes (IV anualizada: 32.9%). El mercado solo descuenta ±1.9% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+4.0%) está FUERA del implied move ±2.0% para los 2d restantes (IV anualizada: 33.7%). El mercado solo descuenta ±2.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "bearish",
@@ -66051,7 +66051,7 @@
           },
           {
             "type": "bullish",
-            "msg": "IV Rank 20% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "msg": "IV Rank 21% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
           },
           {
             "type": "neutral",
@@ -68758,7 +68758,7 @@
         "options_ticker": "XLE",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 1,
         "trade_expiring_soon": true,
         "proxy_price": 62.74,
@@ -68767,9 +68767,9 @@
         "max_pain": 130.3,
         "max_pain_pct": -0.4,
         "max_pain_valid": true,
-        "implied_move_pct": 1.0,
-        "implied_up": 132.11,
-        "implied_down": 129.49,
+        "implied_move_pct": 1.1,
+        "implied_up": 132.24,
+        "implied_down": 129.36,
         "tp_in_range": false,
         "skew": -22.6,
         "skew_detail": {
@@ -68778,8 +68778,8 @@
           "put_price": 0.35,
           "call_price": 0.46
         },
-        "iv_rank": 57.0,
-        "atm_iv": 24.6,
+        "iv_rank": 62.0,
+        "atm_iv": 25.2,
         "hv_252": 24.0,
         "hv_21": 26.3,
         "oi_map": [
@@ -68927,7 +68927,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+12.0%) está FUERA del implied move ±1.0% para los 1d restantes (IV anualizada: 24.6%). El mercado solo descuenta ±1.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+12.0%) está FUERA del implied move ±1.1% para los 1d restantes (IV anualizada: 25.2%). El mercado solo descuenta ±1.1% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -68935,7 +68935,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 57% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 62% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -73296,7 +73296,7 @@
           "high": 2.54,
           "low": 2.46,
           "close": 2.53,
-          "volume": 37484160,
+          "volume": 37623900,
           "ema_f": 2.57,
           "ema_s": 2.64,
           "ema_t": 3.32,
@@ -75499,17 +75499,17 @@
         {
           "date": "2026-12-31",
           "open": 24.31,
-          "high": 24.47,
+          "high": 24.48,
           "low": 23.9,
           "close": 24.11,
-          "volume": 3077383,
+          "volume": 3080700,
           "ema_f": 25.05,
           "ema_s": 26.1,
           "ema_t": 27.91,
           "rsi": 33.5,
           "adx": 25.9,
           "macd_h": 0.084,
-          "vol_r": 0.75,
+          "vol_r": 0.76,
           "signal": 0,
           "score": 10
         }
@@ -78116,14 +78116,14 @@
           "high": 82.86,
           "low": 81.44,
           "close": 82.19,
-          "volume": 7738713,
+          "volume": 8081500,
           "ema_f": 83.09,
           "ema_s": 84.91,
           "ema_t": 90.94,
           "rsi": 35.0,
           "adx": 39.1,
           "macd_h": 0.141,
-          "vol_r": 0.93,
+          "vol_r": 0.97,
           "signal": 0,
           "score": 30
         }
@@ -80016,14 +80016,14 @@
           "high": 25.5,
           "low": 24.06,
           "close": 24.83,
-          "volume": 11084413,
+          "volume": 11244900,
           "ema_f": 26.67,
           "ema_s": 27.77,
           "ema_t": 53.59,
           "rsi": 40.7,
           "adx": 19.1,
           "macd_h": 0.295,
-          "vol_r": 0.71,
+          "vol_r": 0.72,
           "signal": 0,
           "score": 2
         }
@@ -80058,7 +80058,7 @@
         "options_ticker": "ASTS",
         "is_proxy": false,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 6,
         "trade_expiring_soon": false,
         "proxy_price": 24.83,
@@ -80067,9 +80067,9 @@
         "max_pain": 28.0,
         "max_pain_pct": 12.8,
         "max_pain_valid": true,
-        "implied_move_pct": 10.4,
-        "implied_up": 33.25,
-        "implied_down": 26.99,
+        "implied_move_pct": 10.6,
+        "implied_up": 33.31,
+        "implied_down": 26.93,
         "tp_in_range": true,
         "skew": 43.9,
         "skew_detail": {
@@ -80078,8 +80078,8 @@
           "put_price": 1.97,
           "call_price": 1.93
         },
-        "iv_rank": 41.0,
-        "atm_iv": 101.4,
+        "iv_rank": 45.0,
+        "atm_iv": 103.9,
         "hv_252": 107.7,
         "hv_21": 101.6,
         "oi_map": [
@@ -80211,7 +80211,7 @@
           },
           {
             "type": "bullish",
-            "msg": "Tu TP (+10.0%) está dentro del implied move ±10.4% calculado para los 6d restantes del trade (IV anualizada: 101.4%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-26.9%) también está dentro del rango — el trade tiene sentido temporalmente."
+            "msg": "Tu TP (+10.0%) está dentro del implied move ±10.6% calculado para los 6d restantes del trade (IV anualizada: 103.9%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-26.9%) también está dentro del rango — el trade tiene sentido temporalmente."
           },
           {
             "type": "bullish",
@@ -80219,7 +80219,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 41% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 45% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
@@ -82272,7 +82272,7 @@
           "high": 1.48,
           "low": 1.42,
           "close": 1.47,
-          "volume": 2038899,
+          "volume": 2040900,
           "ema_f": 1.4,
           "ema_s": 1.4,
           "ema_t": 1.49,
@@ -82314,7 +82314,7 @@
         "options_ticker": "EVGO",
         "is_proxy": false,
         "expiration": "2027-01-15",
-        "days_to_exp": 14,
+        "days_to_exp": 13,
         "days_remaining": 7,
         "trade_expiring_soon": false,
         "proxy_price": 1.47,
@@ -82323,9 +82323,9 @@
         "max_pain": 1.5,
         "max_pain_pct": 2.0,
         "max_pain_valid": true,
-        "implied_move_pct": 9.6,
-        "implied_up": 1.63,
-        "implied_down": 1.35,
+        "implied_move_pct": 10.0,
+        "implied_up": 1.64,
+        "implied_down": 1.34,
         "tp_in_range": false,
         "skew": 22.2,
         "skew_detail": {
@@ -82334,8 +82334,8 @@
           "put_price": 0.11,
           "call_price": 0.09
         },
-        "iv_rank": 28.0,
-        "atm_iv": 87.0,
+        "iv_rank": 31.0,
+        "atm_iv": 90.3,
         "hv_252": 84.2,
         "hv_21": 90.8,
         "oi_map": [
@@ -82362,15 +82362,15 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+12.1%) está FUERA del implied move ±9.6% para los 7d restantes (IV anualizada: 87.0%). El mercado solo descuenta ±9.6% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+12.1%) está FUERA del implied move ±10.0% para los 7d restantes (IV anualizada: 90.3%). El mercado solo descuenta ±10.0% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
             "msg": "Max Pain en 1.5 (+2.0% vs precio actual) — muy cerca del precio actual. Sin presión direccional significativa desde este ángulo."
           },
           {
-            "type": "bullish",
-            "msg": "IV Rank 28% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "type": "neutral",
+            "msg": "IV Rank 31% — volatilidad en rango normal. Ni cara ni barata."
           }
         ],
         "verdict": "CONFIRMA CON CAUTELA",
@@ -85022,7 +85022,7 @@
         "options_ticker": "SPY",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 3,
         "trade_expiring_soon": false,
         "proxy_price": 723.41,
@@ -85037,8 +85037,8 @@
         "tp_in_range": false,
         "skew": null,
         "skew_detail": {},
-        "iv_rank": 28.0,
-        "atm_iv": 14.6,
+        "iv_rank": 30.0,
+        "atm_iv": 15.0,
         "hv_252": 15.9,
         "hv_21": 20.2,
         "oi_map": [
@@ -85190,24 +85190,24 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+6.2%) está FUERA del implied move ±1.1% para los 3d restantes (IV anualizada: 14.6%). El mercado solo descuenta ±1.1% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+6.2%) está FUERA del implied move ±1.1% para los 3d restantes (IV anualizada: 15.0%). El mercado solo descuenta ±1.1% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
             "msg": "Max Pain en 0.16 (+0.5% vs precio actual) — muy cerca del precio actual. Sin presión direccional significativa desde este ángulo."
           },
           {
-            "type": "bullish",
-            "msg": "IV Rank 28% — volatilidad implícita BAJA respecto al año. Las opciones están baratas. Buen momento para comprar calls si quieres apalancamiento limitado en riesgo."
+            "type": "neutral",
+            "msg": "IV Rank 30% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
             "msg": "Muros de calls (resistencia gamma): 0.17 (OI 59.4K), 0.17 (OI 59.2K). Concentración alta de calls vendidas — los market makers deben vender el subyacente si el precio sube hacia esos strikes (fuerza natural de resistencia)."
           }
         ],
-        "verdict": "CONFIRMA",
-        "verdict_color": "green",
-        "verdict_msg": "Opciones confirman sesgo alcista (2 señales positivas vs 0 negativas). Convicción alta.",
+        "verdict": "CONFIRMA CON CAUTELA",
+        "verdict_color": "yellow",
+        "verdict_msg": "Dirección confirmada pero con advertencias — principalmente que tu TP puede ser ambicioso para el vencimiento actual.",
         "data_quality": "media",
         "total_call_oi": 234411,
         "total_put_oi": 109824
@@ -87786,7 +87786,7 @@
         "options_ticker": "EWP",
         "is_proxy": true,
         "expiration": "2027-01-15",
-        "days_to_exp": 14,
+        "days_to_exp": 13,
         "days_remaining": 3,
         "trade_expiring_soon": false,
         "proxy_price": 54.63,
@@ -87795,7 +87795,7 @@
         "max_pain": 0.29,
         "max_pain_pct": 4.3,
         "max_pain_valid": true,
-        "implied_move_pct": 4.4,
+        "implied_move_pct": 4.6,
         "implied_up": 0.29,
         "implied_down": 0.27,
         "tp_in_range": true,
@@ -87807,7 +87807,7 @@
           "call_price": 0.5
         },
         "iv_rank": 100.0,
-        "atm_iv": 60.8,
+        "atm_iv": 63.1,
         "hv_252": 20.8,
         "hv_21": 17.4,
         "oi_map": [
@@ -87833,14 +87833,6 @@
             "call_oi": 0,
             "put_oi": 8,
             "total_oi": 8,
-            "dominant": "PUT"
-          },
-          {
-            "strike_proxy": 52.0,
-            "strike_asset": 0.27,
-            "call_oi": 0,
-            "put_oi": 1,
-            "total_oi": 1,
             "dominant": "PUT"
           },
           {
@@ -87916,6 +87908,14 @@
             "dominant": "CALL"
           },
           {
+            "strike_proxy": 64.0,
+            "strike_asset": 0.33,
+            "call_oi": 2,
+            "put_oi": 0,
+            "total_oi": 2,
+            "dominant": "CALL"
+          },
+          {
             "strike_proxy": 65.0,
             "strike_asset": 0.33,
             "call_oi": 0,
@@ -87955,7 +87955,7 @@
           },
           {
             "type": "bullish",
-            "msg": "Tu TP (+3.6%) está dentro del implied move ±4.4% calculado para los 3d restantes del trade (IV anualizada: 60.8%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-128.6%) también está dentro del rango — el trade tiene sentido temporalmente."
+            "msg": "Tu TP (+3.6%) está dentro del implied move ±4.6% calculado para los 3d restantes del trade (IV anualizada: 63.1%). El mercado descuenta que ese movimiento es alcanzable. Tu SL (-128.6%) también está dentro del rango — el trade tiene sentido temporalmente."
           },
           {
             "type": "bullish",
@@ -87974,7 +87974,7 @@
         "verdict_color": "green",
         "verdict_msg": "Opciones confirman sesgo alcista (3 señales positivas vs 0 negativas). Convicción alta.",
         "data_quality": "alta",
-        "total_call_oi": 258,
+        "total_call_oi": 260,
         "total_put_oi": 60
       },
       "optimized_at": "2026-03-05",
@@ -90636,7 +90636,7 @@
         "options_ticker": "VXX",
         "is_proxy": true,
         "expiration": "2027-01-22",
-        "days_to_exp": 21,
+        "days_to_exp": 20,
         "days_remaining": 3,
         "trade_expiring_soon": false,
         "proxy_price": 18.68,
@@ -90645,7 +90645,7 @@
         "max_pain": 0.64,
         "max_pain_pct": 1.7,
         "max_pain_valid": true,
-        "implied_move_pct": 4.5,
+        "implied_move_pct": 4.6,
         "implied_up": 0.66,
         "implied_down": 0.6,
         "tp_in_range": false,
@@ -90656,8 +90656,8 @@
           "put_price": 0.7,
           "call_price": 0.89
         },
-        "iv_rank": 31.0,
-        "atm_iv": 62.2,
+        "iv_rank": 33.0,
+        "atm_iv": 63.7,
         "hv_252": 71.9,
         "hv_21": 78.8,
         "oi_map": [
@@ -90813,7 +90813,7 @@
           },
           {
             "type": "warning",
-            "msg": "Tu TP (+11.1%) está FUERA del implied move ±4.5% para los 3d restantes (IV anualizada: 62.2%). El mercado solo descuenta ±4.5% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
+            "msg": "Tu TP (+11.1%) está FUERA del implied move ±4.6% para los 3d restantes (IV anualizada: 63.7%). El mercado solo descuenta ±4.6% en ese plazo. Considera ajustar el TP o ampliar el horizonte temporal."
           },
           {
             "type": "neutral",
@@ -90821,7 +90821,7 @@
           },
           {
             "type": "neutral",
-            "msg": "IV Rank 31% — volatilidad en rango normal. Ni cara ni barata."
+            "msg": "IV Rank 33% — volatilidad en rango normal. Ni cara ni barata."
           },
           {
             "type": "neutral",
